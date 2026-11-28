@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Second Brain</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --sage: #B3C3A6;
+    --sage-dark: #8FA382;
+    --cream: #FBF8F1;
+    --ink: #4A4A3F;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: transparent; font-family: 'Nunito', sans-serif; }
+  .sidebar {
+    background: var(--sage);
+    border-radius: 18px;
+    padding: 18px 14px 14px;
+    max-width: 260px;
+    margin: 0 auto;
+  }
+  h1 {
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--cream);
+    text-align: center;
+    margin: 0 0 14px;
+  }
+  nav { display: flex; flex-direction: column; gap: 8px; }
+  a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 14px;
+    background: var(--cream);
+    color: var(--ink);
+    text-decoration: none;
+    font-size: 14px;
+    border-radius: 999px;
+    box-shadow: 0 2px 0 var(--sage-dark);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  a:hover { transform: translateY(-2px); box-shadow: 0 4px 0 var(--sage-dark); }
+  a:active { transform: translateY(1px); box-shadow: 0 1px 0 var(--sage-dark); }
+  .ic { font-size: 16px; width: 20px; text-align: center; }
+</style>
+</head>
+<body>
+  <div class="sidebar">
+    <h1>Second Brain</h1>
+    <nav>
+      <a target="_top" href="notion://www.notion.so/44f7580408ae4ea182cfdc3c0629908f"><span class="ic">🌸</span>Personal</a>
+      <a target="_top" href="notion://www.notion.so/900ab8a3e50a4e02811c9c9aa5dd9a7a"><span class="ic">🏡</span>Household</a>
+      <a target="_top" href="notion://www.notion.so/bc26043e11da4e80aca29d65e2c5ce54"><span class="ic">💼</span>Business</a>
+      <a target="_top" href="notion://www.notion.so/d7a4397ddc66497fb29f010f3511c3b0"><span class="ic">💻</span>Work</a>
+      <a target="_top" href="notion://www.notion.so/1b2f5219b149437a965cecf950e39fde"><span class="ic">📚</span>Library</a>
+      <a target="_top" href="notion://www.notion.so/149e69c215274c51963f397c43dcdf10"><span class="ic">🎥</span>Content Creation</a>
+      <a target="_top" href="notion://www.notion.so/25dc7e0365e58004b4c5ec7a4ecef136"><span class="ic">🪶</span>Commonplace Book</a>
+    </nav>
+  </div>
+</body>
+</html>
