@@ -15,9 +15,14 @@
     font-family: -apple-system, BlinkMacSystemFont, sans-serif;
   }
 
+  /* Max size of the clock — change this one number to resize everything */
+  :root { --clock-width: 185px; }
+
   .clock-stage {
     position: relative;
-    width: 260px;
+    /* never bigger than --clock-width, and shrinks to fit a small Notion embed */
+    width: min(var(--clock-width), 100vw, calc(100vh * 1.257));
+    container-type: inline-size;
   }
 
   .clock-img {
@@ -47,21 +52,21 @@
   .time-text {
     font-family: 'Digital-7';
     font-weight: 700;
-    font-size: 54px;
-    letter-spacing: 4px;
+    font-size: 20.8cqw;
+    letter-spacing: 1.5cqw;
     color: #ffe1b2;
-    text-shadow: 0 0 4px #ffe1b2, 0 0 5px rgba(255, 225, 178, 0.3);
+    text-shadow: 0 0 1.5cqw #ffe1b2, 0 0 2cqw rgba(255, 225, 178, 0.3);
   }
 
   .date-text {
-    margin-top: -4px;
+    margin-top: -1.5cqw;
     font-family: -apple-system, BlinkMacSystemFont, sans-serif;
     font-weight: 700;
-    font-size: 14px;
-    letter-spacing: 1.4px;
+    font-size: 5.4cqw;
+    letter-spacing: 0.55cqw;
     text-transform: uppercase;
     color: #ffe1b2;
-    text-shadow: 0 0 4px #ffe1b2, 0 0 10px rgba(255, 225, 178, 0.6);
+    text-shadow: 0 0 1.5cqw #ffe1b2, 0 0 4cqw rgba(255, 225, 178, 0.6);
     text-align: center;
   }
 </style>
